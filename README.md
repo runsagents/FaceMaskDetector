@@ -1,3 +1,5 @@
+> **Archived as history.** Built **January 2021** — production-style computer vision two years before ChatGPT existed: PyTorch, FaceNet, MobileNetV2, Dockerised Flask app, deployed to Azure during COVID. Kept unchanged (apart from this note) as a receipt of what "doing AI" looked like before the hype.
+
 # Face Mask Detector
 
 ### Face Mask Detection system built with PIL, Pytorch using Deep Learning and Computer Vision algorithms to detect face masks in images and real-time video streams.
@@ -21,9 +23,10 @@ With this in mind, I've developed the 'Face Mask Detection System.' This tool is
 
 ## Project demo
 
-### [Deployed model on Azure web service](https://facemask.azurewebsites.net)
+### Live demo (historical)
 
-Note: Please use appropriate picture 
+The model ran as an Azure web service during 2021; the deployment has since been retired.
+
 
 Model returns image with bounding box on detected face filled with red or green depending whether mask is detected or not
 
