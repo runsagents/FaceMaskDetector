@@ -69,7 +69,9 @@ Kaggle datasets
 RMFD dataset (See here)
 
 ## Results
-### TBA (After publication) and training screepts will be uploaded
+### Training scripts
+
+Never uploaded — this repo predates my habit of finishing READMEs. The code, Dockerfile and demo GIFs are the artifact.
 ## License
 This project is under MIT license © [Shakhzod Shukurov](https://github.com/shushukurov/FaceMaskDetector/blob/main/LICENSE)
 
